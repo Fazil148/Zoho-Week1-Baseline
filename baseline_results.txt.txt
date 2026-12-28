@@ -1,0 +1,21 @@
+ZOHO – WEEK 1 BASELINE ASSESSMENT
+
+Domain: Software Development & Cloud Technologies  
+Challenge: Zoho Coding / Hiring
+
+Total Questions: 10  
+Correct Answers: 10  
+Incorrect Answers: 0  
+Score: 100%
+
+Topics Assessed:
+1. Programming fundamentals
+2. Assignment operator
+3. Data types
+4. Input and output
+5. Arithmetic operators
+6. Comparison operators
+7. Conditional statements
+8. Loops
+
+Status: Initial baseline assessment completed.
